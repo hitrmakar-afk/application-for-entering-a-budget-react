@@ -1,0 +1,60 @@
+.statistics-card {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s, box-shadow 0.3s;
+  border-left: 4px solid;
+}
+
+.statistics-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.statistics-card.balance {
+  border-left-color: #667eea;
+}
+
+.statistics-card.income {
+  border-left-color: #4bc0c0;
+}
+
+.statistics-card.expense {
+  border-left-color: #ff6384;
+}
+
+.statistics-card.negative {
+  border-left-color: #ff6b6b;
+}
+
+.statistics-card.count {
+  border-left-color: #ffce56;
+  background: #ffffff;
+}
+
+.card-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.card-icon {
+  font-size: 28px;
+}
+
+.card-header h3 {
+  font-size: 14px;
+  font-weight: 500;
+  color: #868e96;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.card-value {
+  font-size: 28px;
+  font-weight: 700;
+  color: #212529;
+}
+
